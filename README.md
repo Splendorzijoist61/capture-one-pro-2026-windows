@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Capture One Pro 2026 logo" width="96"></p>
 <h1 align="center">Capture One Pro 2026</h1>
 <p align="center">Pro RAW editor and tethering tool for Windows with colour grading, assisted masking and session-based file management</p>
+<p align="center"><b>Capture One Pro 2026 16.9.2 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
