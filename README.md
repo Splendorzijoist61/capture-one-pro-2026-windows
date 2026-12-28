@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Capture One Pro 2026 logo" width="96"></p>
 <h1 align="center">Capture One Pro 2026</h1>
 <p align="center">Pro RAW editor and tethering tool for Windows with colour grading, assisted masking and session-based file management</p>
-<p align="center"><b>Capture One Pro 2026 16.9.2 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Capture One Pro 2026 16.9.2 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-16.9.2-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -22,33 +24,34 @@ The editor is sold as a subscription, with a perpetual licence also available, a
 
 ## Screenshots
 
-![Capture One Pro 16.9.2 on Windows with a portrait open and the advanced Color Editor panel](screenshots/capture_one_pro_2026_color_editor.png)
+![Capture One Pro 16.9.2 on Windows with a portrait open and the advanced Color Editor panel](screenshots/capture-one-pro-2026-1.png)
 
-![Capture One Pro session library on Windows showing folders, albums and the thumbnail browser](screenshots/capture_one_pro_2026_session.png)
+![Capture One Pro session library on Windows showing folders, albums and the thumbnail browser](screenshots/capture-one-pro-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Color Editor:** Basic and advanced modes adjust hue, saturation and lightness for chosen colour ranges, with a separate skin tone tab for portraits.
-
 - **Camera profiles:** Custom profiles for more than 550 camera bodies, with highlights and shadows recovery and film-like looks applied as a starting point that stays editable.
-
 - **Tethering:** Shoot straight into the computer over USB, network cable or Wi-Fi. Live View, Snap to Eye focus and Next Capture Adjustments keep the session moving.
-
 - **Assisted masking:** Masking finds the subject or the background automatically, and masks can be refined, combined and saved with the image.
-
 - **Match Look:** Copy the colour style of a reference image onto the current shot in one click, then fine-tune the result by hand.
-
 - **Enhanced Denoise:** Recovers detail from high-ISO frames while keeping skin and fine texture intact, without the waxy look.
-
 - **Sessions and catalogs:** Sessions bundle captures, selects and output recipes for one job; catalogs index a whole library with albums, smart folders and ratings.
-
 - **Workspace and shortcuts:** Tool tabs, panels and the viewer are draggable, and custom keyboard shortcuts map frequent actions. Settings travel with the workspace.
 
-## How it works
+## What's new in 16.9.2
+
+- **Color Editor**
+- **Camera profiles**
+- **Tethering**
+- **Assisted masking**
+
+## How to install
 
 1. Press the download button on this page and save the Capture One Pro 16.9.2 installer for Windows from the landing page.
 2. Run the setup, start the trial or enter the licence key, and let the wizard install the editor.
@@ -126,6 +129,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: capture one pro 2026 · capture one pro 2026 free download · capture one pro 2026 full version · capture one pro 2026 offline installer · capture one pro 2026 windows 11 · capture one pro 2026 windows 10 · capture one pro 2026 setup · capture one pro 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
