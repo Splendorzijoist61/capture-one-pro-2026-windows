@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_capture-one-pro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Capture One Pro 2026 is the desktop RAW editor from Capture One A/S, the company that split off from Phase One in 2019. The current build is 16.9.2, released on 3 December 2026. It runs on 64-bit Windows 10 and Windows 11 alongside the macOS version, and a licence works on one platform at a time.
@@ -29,7 +29,7 @@ The editor is sold as a subscription, with a perpetual licence also available, a
 ![Capture One Pro session library on Windows showing folders, albums and the thumbnail browser](screenshots/capture-one-pro-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_capture-one-pro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -127,7 +127,7 @@ Use the download button on this page. It opens the Capture One Pro 16.9.2 guide 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_capture-one-pro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
