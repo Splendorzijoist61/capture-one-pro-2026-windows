@@ -34,7 +34,6 @@ The editor is sold as a subscription, with a perpetual licence also available, a
 
 ## Features
 
-
 - **Color Editor:** Basic and advanced modes adjust hue, saturation and lightness for chosen colour ranges, with a separate skin tone tab for portraits.
 - **Camera profiles:** Custom profiles for more than 550 camera bodies, with highlights and shadows recovery and film-like looks applied as a starting point that stays editable.
 - **Tethering:** Shoot straight into the computer over USB, network cable or Wi-Fi. Live View, Snap to Eye focus and Next Capture Adjustments keep the session moving.
@@ -129,9 +128,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_capture-one-pro-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: capture one pro 2026 · capture one pro 2026 free download · capture one pro 2026 full version · capture one pro 2026 offline installer · capture one pro 2026 windows 11 · capture one pro 2026 windows 10 · capture one pro 2026 setup · capture one pro 2026 x64*
 
 ## Credits
 
